@@ -212,7 +212,3 @@ public class CurrencyConverterProxy implements CurrencyConverter {
 | Adapter   | `ThirdPartyCurrencyAdapter.java`          | Dashboard → Currency Converter card                    |
 | Flyweight | `ExpenseCategoryFlyweightFactory.java`    | Create/Edit Expense (category always shared instance)  |
 | Proxy     | `CurrencyConverterProxy.java`             | Dashboard → Currency Converter card, server logs       |
-{{ ... }}
-- `src/main/java/com/financialtracker/prototype/RecurringExpense.java`
-- `src/main/java/com/financialtracker/prototype/RecurringIncome.java`
-{{ ... }}
